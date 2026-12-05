@@ -1,0 +1,10 @@
+model_name: simplekt, emb_type: qid
+500 học sinh, 6898 cặp; tỉ lệ vi phạm 0.0454 [0.0382; 0.0528]
+Δ trung bình +0.06364; trung vị |Δ| 0.02830
+Tỉ lệ cặp có |Δ| < 0.0001: 0.0771
+E2 (sai → đúng), ngưỡng 0.05: không kết luận
+               mean  size
+khoang_cach              
+1            0.0160  1316
+2–5          0.0348  2733
+6+           0.0691  2849

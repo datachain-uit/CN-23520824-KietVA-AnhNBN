@@ -1,0 +1,9 @@
+500 học sinh, 7165 cặp; tỉ lệ vi phạm 0.0176 [0.0137; 0.0215]
+Δ trung bình -0.07455; trung vị |Δ| 0.03517
+Tỉ lệ cặp có |Δ| < 0.0001: 0.0854
+E2 (đúng → sai), ngưỡng 0.05: chiều ngược, chỉ để đối chứng
+               mean  size
+khoang_cach              
+1            0.0023  1326
+2–5          0.0186  2798
+6+           0.0233  3041
