@@ -1,0 +1,6 @@
+5827 câu có ít nhất 30 lần trả lời trong phần huấn luyện
+ρ toàn bộ = +0.037; |ρ| = 0.037 [CI 95%: 0.008; 0.065]
+ρ trong KC (theo dấu của ρ toàn bộ): trung vị 0.165 trên 198 KC có ít nhất 10 câu
+ρ(|mu|, log số lần trả lời) = +0.025 (ảnh hưởng của tần suất)
+Độ tin cậy split-half của tỉ lệ sai = 0.954; trần của |ρ| ≈ 0.977
+Điều kiện (i) |ρ| < 0.5: True; (ii) trung vị trong KC < 0.3: True -> E1: lệch đáng kể
