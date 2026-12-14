@@ -8,7 +8,7 @@ Script: `e1_difficulty.py` (bản 05/12/2026). Chạy trên CPU, fold 0, seed 0.
 | Mô hình | Checkpoint | run_id gốc | Nguồn |
 | --- | --- | --- | --- |
 | AKT | `AKT/model.ckpt` | `AKT_pyKT_f0_s42_20261025-1009` | `runs trên drive` |
-| simpleKT | `sSIMPLEKT_pyKT_f0_s42_20261025-1447` | `<điền run_id>` | `runs trên drive` |
+| simpleKT | `simpleKT/model.ckpt` | `SIMPLEKT_pyKT_f0_s42_20261025-1447` | `runs trên drive` |
 
 - Dữ liệu: `train_valid_sequences.csv` (bỏ `fold == 0` làm phần validation).
 - pyKT: eec087e.

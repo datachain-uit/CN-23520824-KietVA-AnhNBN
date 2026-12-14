@@ -23,7 +23,6 @@ paper/
 paper/
 **/paper/
 *.pdf
-*.csv
 *.parquet
 
 # registry tổng hợp theo lần chạy (không có dữ liệu theo học sinh)
