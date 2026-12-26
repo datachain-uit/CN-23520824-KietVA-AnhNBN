@@ -33,8 +33,6 @@ GPU T4 runs were done on Kaggle.
 
 | Path | Content |
 |---|---|
-| `src/` |  |
-| `notebooks/` |  |
 | `tests/` | Overfitting, shuffled-label and intervention checks |
 | `results/runs/` | One folder per run: config.json, env.json, history.csv (per epoch), metrics.json; most pyKT runs also have training, prediction and memory logs. |
 | `results/runs/registry/` | `registry.csv` lists all runs; `approved.csv` lists the reviewed runs |
